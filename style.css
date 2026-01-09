@@ -1,0 +1,185 @@
+html {
+	font-family: arial;
+}
+
+body {
+	padding-left: 70px;
+}
+
+body.index {
+	background-color: black;
+	color: ghostwhite;
+}
+
+body.diskografie {
+	background-color: darkgray;
+	color: black;
+	gap: 40px;
+}
+
+h1 {
+	font-size: 120px;
+}
+
+h2 {
+	font-size: 70px;
+}
+
+h3 {
+	font-size: 28px;
+}
+
+p {
+	width: 100%;
+	max-width: 1500px;
+	font-size: 40px;
+}
+
+.img {
+	width: 50px;
+}
+
+ul {
+	padding-left: 0;
+	color: black;
+}
+
+li {
+	font-size: 18px;
+	padding-block: 10px;
+	list-style: none;
+}
+
+li + li {
+	border-top: 1px solid currentColor;
+}
+
+.mitglieder-container {
+	display: flex;
+	align-items: flex-start;
+	gap: 100px;
+}
+
+.bandbild {
+	width: 500px;
+	height: auto;
+	border-radius: 10px;
+}
+
+
+.mitglieder ul {
+	color: ghostwhite;
+}
+
+.diskografie {
+	width: 100%;
+	max-width: 2000px;
+}
+
+
+.diskografie img {
+	width: 100%;
+	height: auto;
+	object-fit: cover;
+}
+
+.cover-containers {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	gap: 24px;
+	margin-top: 40px;
+}
+
+.cover {
+	background-color: white;
+	box-shadow: 0px 10px 15px 0px rgba(0, 0, 0, 0.3);
+	padding: 10px 20px 20px;
+	box-sizing: border-box;
+
+	/* 5 Karten pro Zeile */
+	flex: 0 1 calc(20% - 24px);
+	max-width: 260px;
+}
+
+.cover img {
+	width: 100%;
+	height: auto;
+	display: block;
+	margin-bottom: 10px;
+}
+
+
+.cover h2 {
+	font-size: 30px;
+}
+
+table {
+	border-collapse: collapse;
+	width: 100%;
+	max-width: 2000px;
+	background-color: ghostwhite;
+	border-radius: 10px;
+	overflow: hidden;
+}
+
+th {
+	background-color: red;
+	color: ghostwhite;
+	padding: 15px;
+	font-size: 20px;
+	border: 1px solid #000;
+}
+
+td {
+	padding: 15px;
+	color: black;
+	border: 1px solid #000;
+}
+
+table img {
+	width: 120px;
+	height: auto;
+	border-radius: 10px;
+}
+
+body.index .diskografie table th {
+	width: 25%;
+}
+
+body.index .diskografie table th:first-child {
+	width: 50%;
+}
+
+body.index .diskografie table img {
+	opacity: 1;
+	cursor: pointer;
+	transition: opacity 200ms;
+}
+
+body.index .diskografie table td:first-child a:hover img {
+	opacity: 0.85;
+}
+
+body.index .diskografie table td:nth-child(2) a:hover {
+	color: color-mix(in srgb, red 80%, #fff);
+}
+
+a {
+	color: red;
+}
+
+
+.gf,
+.mw,
+.rfdl,
+.sc,
+.o,
+.ezp,
+.pit {}
+
+
+.maininfo a {
+	font-size: 40px;
+	color: black;
+}
